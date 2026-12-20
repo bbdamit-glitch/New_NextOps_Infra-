@@ -9,7 +9,7 @@ terraform {
       resource_group_name = "nextops-rg"
         storage_account_name = "bankendstorage"                              
     container_name       = "nextstopstate"                               
-    key                  = "tfstate"                
+    key                  = "devdtfstate"                
   }
 }
 

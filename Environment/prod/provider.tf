@@ -6,10 +6,10 @@ terraform {
     }
   }
     backend "azurerm" {   
-      resource_group_name = "vm-rg"
-        storage_account_name = "newamitstg"                              
-    container_name       = "amitstatefile"                               
-    key                  = "prod.terraform.tfstate"                
+      resource_group_name = "nextops-rg"
+        storage_account_name = "bankendstorage"                              
+    container_name       = "nextstopstate"                               
+    key                  = "prodtfstate"                
   }
 }
 
